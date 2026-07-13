@@ -1,6 +1,6 @@
 /* ==========================================================================
    PAGE NAVIGATION
-   The nav links don't do real page loads — they swap which .page is visible
+   The nav links don't do real page loads: they swap which .page is visible
    and fade it in. Add a new page by giving it an id="page-<name>" plus a
    matching <a id="nav-<name>"> link in the nav.
    ========================================================================== */
@@ -50,7 +50,7 @@ function toggleTheme() {
 /* ==========================================================================
    ACCORDION TOGGLE
    Shared by Experience "other roles", Education "other qualifications", and
-   Portfolio "details" panels — anything with class="accordion" and an id.
+   Portfolio "details" panels: anything with class="accordion" and an id.
    ========================================================================== */
 function toggleAccordion(id) {
   document.getElementById(id).classList.toggle("open");
@@ -106,7 +106,7 @@ function slideChange(id, direction) {
    Projects using the plain logo header (see index.html) don't need it.
    ========================================================================== */
 window.addEventListener("load", () => {
-  ["ss-watch", "ss-qr", "ss-info"].forEach(initSlideshow);
+  ["ss-watch", "ss-qr", "ss-info", "ss-makeup", "ss-lmk"].forEach(initSlideshow);
 
   const home = document.getElementById("page-home");
   home.classList.add("visible");

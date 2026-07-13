@@ -1,6 +1,6 @@
 /* ==========================================================================
    RESET + THEME VARIABLES
-   Change colors here — everything on the site pulls from these variables.
+   Change colors here: everything on the site pulls from these variables.
    ========================================================================== */
 *, *::before, *::after {
   box-sizing: border-box;
@@ -543,7 +543,7 @@ nav {
 /* ==========================================================================
    ACCORDION (shared pattern)
    Used by: Experience "other roles", Education "other qualifications",
-   and the Portfolio "details" panel. One set of rules, reused everywhere —
+   and the Portfolio "details" panel. One set of rules, reused everywhere:
    add a new collapsible block by reusing these classes, no new CSS needed.
    ========================================================================== */
 .accordion {
@@ -623,7 +623,7 @@ nav {
   flex-shrink: 0;
 }
 
-/* toggle-row text — kept per-section since the hierarchy differs
+/* toggle-row text, kept per-section since the hierarchy differs
    (experience leads with an uppercase company name; education and
    portfolio lead with a plain label), not just a styling variant */
 .eot-co {
@@ -917,23 +917,6 @@ nav {
   object-fit: contain;
   background: var(--bg2);
 }
-
-/* --- logo header (used until a project has real screenshots to slot in) --- */
-.slideshow-logo {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 28px;
-}
-
-.slideshow-logo img {
-  max-width: 55%;
-  max-height: 64px;
-  object-fit: contain;
-}
-
-.logo-bg-lmk { background: #0d0d0f; }
-.logo-bg-makeup { background: #f8f4f2; }
 
 .portfolio-info {
   padding: 18px 22px;

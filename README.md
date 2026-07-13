@@ -1,4 +1,4 @@
-# Rehan Fernando — Portfolio Website
+# Rehan Fernando, Portfolio Website
 
 Personal portfolio website built with HTML and CSS, showcasing my experience, skills, education, and projects.
 
@@ -23,8 +23,8 @@ assets/images/       # one folder per project
 ```
 
 ## Making changes
-- **Text/content:** edit `index.html` directly — each section (About, Experience, Portfolio, etc.) is commented so it's easy to find.
-- **Add a portfolio project:** copy one `.portfolio-card` block in the Portfolio section and edit it. See the comment above the portfolio grid for details on photos vs. logo-header cards.
+- **Text/content:** edit `index.html` directly. Each section (About, Experience, Portfolio, etc.) is commented so it's easy to find.
+- **Add a portfolio project:** copy one `.portfolio-card` block in the Portfolio section and edit it. See the comment above the portfolio grid for details.
 - **Add an experience/education entry:** copy one `.accordion` block and give it a unique `id`.
 - **Styling:** all colors/spacing live in `assets/css/style.css`; theme colors are CSS variables at the top (`:root` for light, `[data-theme="dark"]` for dark).
 
